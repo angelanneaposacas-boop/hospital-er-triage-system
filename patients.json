@@ -1,0 +1,26 @@
+[
+  {
+    "patient_id": "ER-100",
+    "name": "Renalyn Decipolo",
+    "age": 19,
+    "condition": "Headache",
+    "severity": 3,
+    "arrival_order": 1
+  },
+  {
+    "patient_id": "ER-101",
+    "name": "Ma. Tereza Salondaga",
+    "age": 19,
+    "condition": "Heart ache",
+    "severity": 3,
+    "arrival_order": 2
+  },
+  {
+    "patient_id": "ER-102",
+    "name": "Angel Anne Aposacas",
+    "age": 20,
+    "condition": "Heart Ache and Head Ache",
+    "severity": 3,
+    "arrival_order": 3
+  }
+]
